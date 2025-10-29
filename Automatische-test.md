@@ -1,10 +1,10 @@
 Toetsenbord navigatie:
 
-ik kan makkelijk door de site heen "tabben" en de linkjes werken met de "enter" knop, de product slider was wel erg lastig te navigeren.
+ik kan makkelijk door de site heen "tabben" en de linkjes werken met de "enter" knop.
 
 Screen reader test:
 
-De screen reader las het grootste deel voor, alleen de video's, product slider en de footer konden niet goed worden voorgelezen.
+De screen reader las het grootste deel voor, alleen icoontjes zoals return en settings werden uitgesproken als link link dit heb ik opgelost door een label toe te voegen in deze issue: [16422993473e652243fdee1f808d39a13b7cf133](https://github.com/gijscreator/all-human-accessible-website/commit/16422993473e652243fdee1f808d39a13b7cf133)
 
 Interactive elements test:
 
@@ -12,4 +12,4 @@ Veel knoppen zijn dezelfde kleur als elementen die gewoon ter decoratie zijn in 
 
 Take advantage of headings and landmarks:
 
-Zoals in de automatische test gezien is de structuur van h elementen niet goed. er staan bijvoorbeeld 2 h1tjes op 1 pagina, dat is nooit de bedoeling.
+Alle landmarks en headings zijn goed, in de goede volgorde
