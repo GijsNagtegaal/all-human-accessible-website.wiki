@@ -1,1 +1,0 @@
-Wcag audit voor snappthis
